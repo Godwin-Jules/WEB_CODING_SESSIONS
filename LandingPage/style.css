@@ -6,7 +6,7 @@
   --color-header-bg: rgb(70, 70, 70);
   --color-description: #404040;
   --color-form-border: #D5D5D5;
-  --transition: all 0.3s ease;
+  --transition: all 0.4s ease;
 }
 * {
   box-sizing: border-box;
@@ -85,27 +85,15 @@ header nav a button:focus {
   display: relative;
   width: auto;
   height: auto;
-  background: url("assets/img/HeroImage.jpg") center/cover no-repeat;
+  background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)), url("assets/img/HeroImage.jpg") center/cover;
   margin: 0;
   padding: 190px 300px;
-}
-.cover {
-  position: absolute;
-  top: 100px;
-  left: 0;
-  right: 0;
-  display: block;
-  height: 720px;
-  width: 100%;
-  background-color: #ffffff9b;
-  z-index: 2;
 }
 .hero_content {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  z-index: 4;
 }
 .section_hero h1 {
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -120,4 +108,179 @@ header nav a button:focus {
   text-align: center;
   font-size: 26px;
   width: 700px;
+}
+.hero_content a {
+  margin: 0;
+  padding: 0;
+}
+.hero_content button {
+  border: 5px solid var(--color-secondary);
+  border-radius: 7px;
+  padding: 16px 35px;
+  font-family: Poppins, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  background: #00000000;
+}
+.hero_content button:hover,
+.hero_content button:focus {
+  background-color: var(--color-white);
+  transition: var(--transition);
+}
+.section_charact {
+  margin-top: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.section_charact h2,
+.section_about h2 {
+  font-size: 35px;
+  color: var(--color-secondary);
+  text-align: center;
+}
+.section_charact article {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 1280px;
+}
+.section_charact article:nth-of-type(2n) {
+  background-color: var(--color-form-border);
+}
+main article:first-of-type .article_content {
+  padding-top: 50px;
+}
+.article_content {
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 0;
+}
+article:nth-of-type(2n) .article_content {
+  flex-direction: row-reverse;
+}
+.desc_image img{
+  width: 500px;
+  height: auto;
+  border-radius: 20px;
+}
+.article_content .description {
+  display: flex;
+  flex-direction: column;
+}
+.description {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.description h3 {
+  font-size: 32px;
+  margin: 0 0 25px;
+}
+.description div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 0 20px;
+  padding: 0;
+}
+.description div * {
+  font-family: Inter, sans-serif;
+  font-size: 24px;
+}
+.description div h4 {
+  margin: 0;
+}
+.description div p {
+  margin: 5px;
+  padding-left: 0;
+}
+.description div ul {
+  padding-left: 20px;
+  margin: 0;
+}
+.description ul li {
+  margin-bottom: 15px;
+}
+main article:nth-of-type(3) .description ul li {
+  margin-bottom: 0;
+}
+
+/* --------- SECTION ABOUT ---------- */
+.section_about {
+  margin-top: 150px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.about_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  width: 100%;
+  margin: 0;
+}
+.about_about {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 80px;
+  width: 100%;
+  padding: 0;
+}
+.about_about h3 {
+  font-size: 30px;
+  color: var(--color-primary);
+  margin-bottom: 35px;
+}
+.about_address {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+}
+
+.about_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.address_content * {
+  font-family: Inter, sans-serif;
+}
+.add_country {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 10px 0 15px;
+}
+.add_country h4 {
+  margin: 0;
+}
+.add_country p {
+  margin: 10px 0;
+  width: 330px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.form {
+  width: 50%;
 }
