@@ -6,6 +6,7 @@
   --color-header-bg: rgb(70, 70, 70);
   --color-description: #404040;
   --color-form-border: #D5D5D5;
+  --color-input-bg: rgba(217, 217, 217, 0.1);
   --transition: all 0.4s ease;
 }
 * {
@@ -145,7 +146,7 @@ header nav a button:focus {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  max-width: 1280px;
+  /* max-width: 1280px; */
 }
 .section_charact article:nth-of-type(2n) {
   background-color: var(--color-form-border);
@@ -163,13 +164,15 @@ main article:first-of-type .article_content {
   gap: 80px;
   padding: 100px 0;
 }
-article:nth-of-type(2n) .article_content {
+article:nth-of-type(2n+1) .article_content {
   flex-direction: row-reverse;
 }
 .desc_image img{
   width: 500px;
-  height: auto;
+  height: 500px;
   border-radius: 20px;
+  object-fit: cover;
+  object-position: center;
 }
 .article_content .description {
   display: flex;
@@ -239,7 +242,7 @@ main article:nth-of-type(3) .description ul li {
   align-items: center;
   gap: 80px;
   width: 100%;
-  padding: 0;
+  padding: 0 50px;
 }
 .about_about h3 {
   font-size: 30px;
@@ -283,4 +286,94 @@ main article:nth-of-type(3) .description ul li {
 
 .form {
   width: 50%;
+  background: rgb(248, 248, 248, 0.65);
+  padding: 20px 35px 35px;
+  border-radius: 12px;
+}
+.form h3 {
+  text-align: center;
+}
+.form form,
+.form div {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
+.form_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+.form form {
+  gap: 50px;
+}
+.form div {
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+}
+.form label {
+  font-weight: bold;
+}
+.form input {
+  border: 2px solid var(--color-form-border);
+  border-radius: 8px;
+  background: var(--color-input-bg);
+  height: 65px;
+}
+.form button {
+  background: var(--color-white);
+  border: 3px solid var(--color-primary);
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 25px;
+  height: 65px;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  align-self: center;
+  padding: 5px 20px;
+}
+.form button img {
+  height: 40px;
+}
+
+/* --------------- PARTIE FOOTER -----------------*/
+footer {
+  background-color: var(--color-header-bg);
+  margin: 0;
+  padding: 0 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 150px;
+}
+footer h3 {
+  color: var(--color-white);
+  font-size: 25px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+footer .footer_menu,
+footer .footer_social {
+  display: flex;
+  gap: 20px;
+}
+.footer_menu a {
+  color: var(--color-primary);
+  font-weight: bold;
+}
+.footer_social img {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  background: var(--color-black);
+  border-radius: 50%;
+}
+.footer_social img:hover {
+  background: var(--color-white);
+  transition: var(--transition);
 }
