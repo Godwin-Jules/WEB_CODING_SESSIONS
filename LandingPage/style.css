@@ -168,8 +168,8 @@ article:nth-of-type(2n+1) .article_content {
   flex-direction: row-reverse;
 }
 .desc_image img{
-  width: 500px;
-  height: 500px;
+  width: 550px;
+  height: 450px;
   border-radius: 20px;
   object-fit: cover;
   object-position: center;
