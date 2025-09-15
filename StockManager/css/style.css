@@ -5,10 +5,14 @@
 body {
   margin: 0;
   padding: 0;
+  width: 100%;
 }
 
 /* HEADER STYLING */
 header {
+  position: sticky;
+  top: 0;
+  left: 0;
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -105,9 +109,12 @@ main {
   background-color: rgb(109, 109, 109, 0.75);
   border: 3px solid rgba(109, 109, 109);
   border-radius: 3px;
+  transition: all 0.3s ease;
 }
 .main-banner button:hover {
   background-color: rgb(109, 109, 109);
+  transition: all 0.3s ease;
+  transform: rotate(360deg);
 }
 .main-banner button a {
   text-decoration: none;
@@ -116,49 +123,247 @@ main {
 }
 
 .section {
-  padding-top: 50px;
+  margin: 0;
+  padding: 0;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   width: 100%;
   height: auto;
 }
-.main-services {
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-}
-.main-services h2 {
+.section h2 {
   font-size: 35px;
+  margin-top: 100px;
   color: rgb(238, 143, 95)
 }
-.main-services article {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  align-items: center;
-  padding: 30px;
-  gap: 20px;
-}
-article .description {
+.main-services .articles {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
-  width: 30%;
+  justify-content: center;
+  margin: 0;
+  padding: 25px 25px 0;
 }
-article div {
-  width: 70%
+.main-services .articles article {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+  padding: 50px 30px;
+  /* gap: 120px; */
 }
-article.description h3 {
+.main-services .articles article:last-of-type {
+  flex-direction: row-reverse;
+  padding-bottom: 0;
+}
+.main-services article .description {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 35px;
+  width: 40%;
+  padding: 0 35px;
+}
+.main-services article .description h3 {
   font-size: 30px;
+  margin: 0;
   text-align: center;
   color: rgb(109, 109, 109);
 }
-article.description p {
+.main-services article .description p {
   text-align: center;
-  max-width: 200px
+  max-width: 350px
+}
+.main-services article .description button,
+.contact form button,
+.others button {
+  margin: 0;
+  padding: 12px 50px;
+  background-color: rgb(33, 33, 33);
+  color: lightgray;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+.main-services article .description button:hover,
+.main-services article .description button:focus,
+.contact form button:hover,
+.contact form button:focus,
+.others button:hover,
+.others button:focus {
+  background-color: lightslategray;
+  color: white;
+  transition: all 0.3s ease;
+  transform: translateY(-2px);
+}
+.main-services article .article_assets {
+  width: 60%;
+  padding: 0 35px;
+  display: grid;
+  grid: auto / repeat(2, 1fr);
+  column-gap: 12px;
+  row-gap: 12px;
+}
+.main-services .article_assets img {
+  width: 250px;
+  height: 300px;
+  border-radius: 12px;
+}
+
+.main-testimonials .articles {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.main-testimonials .articles article {
+  border: 1px solid lightgray;
+  border-radius: 12px;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 350px;
+  max-width: 500px;
+  background-color: lightgoldenrodyellow;
+}
+.main-testimonials article img {
+  border-radius: 50%;
+}
+.main-testimonials article h3 {
+  font-size: 25px;
+  margin-bottom: 0;
+}
+.main-testimonials article p {
+  margin: 20;
+  padding: 0;
+  min-width: 200px;
+  max-width: 400px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  width: 100%;
+  padding: 0;
+  /* background-color: lightgoldenrodyellow; */
+}
+.contact .form {
+  margin-left: 50px;
+  padding: 20px;
+  min-width: 600px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 65%;
+}
+.contact .form p {
+  margin: 0;
+  padding: 10px 0;
+}
+.contact form {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.contact form div {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+.contact form div label {
+  font-weight: bold;
+}
+.contact form div label::after {
+  content: " :";
+  font-weight: bold;
+}
+.contact form div input {
+  border: 2px solid lightgray;
+  border-radius: 5px;
+  padding: 5px 12px;
+  height: 25px;
+  min-width: 350px;
+}
+.contact form div input:focus {
+  outline: none;
+  box-shadow: 0 0 2px 1px rgb(139, 139, 139);
+}
+
+.contact .others {
+  width: 25%;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+}
+.others button {
+  padding: 12px 25px;
+}
+
+/* -------- PARTIE FOOTER ----------*/
+footer {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(109, 109, 109);
+}
+footer .info {
+  padding: 10px 100px 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+footer .info p {
+  font-weight: bold;
+  color: white;
+}
+footer .media {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+}
+footer .media img {
+  border-radius: 50%;
+  padding: 8px;
+  margin: 8px;
+  background-color: #000;
+  width: 25px;
+  height: 25px;
+  transition: all 0.3s ease;
+}
+footer .info img:hover {
+  background-color: white;
+  transition: all 0.3s ease;
+  transform: rotate(360deg);
+}
+footer .copy {
+  text-align: center;
+  font-weight: bold;
+}
+footer .copy p {
+  /* margin-top: 0; */
+  padding: 10px;
+  font-size: 12px;
 }
