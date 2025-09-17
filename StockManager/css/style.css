@@ -21,6 +21,7 @@ header {
   justify-content: space-between;
   align-items: center;
   background-color: rgb(109, 109, 109);
+  z-index: 10;
 }
 .logo-section {
   display: flex;
@@ -33,7 +34,13 @@ header {
 .logo-section img {
   width: 50px;
   border-radius: 50%;
+  transition: all 0.3s ease;
 }
+.logo-section img:hover {
+  margin-right: 25px;
+  transform: scale(1.5) rotate(360deg);
+  transition: all 0.3s ease;
+} 
 .logo-section h3 {
   color: #fff
 }
@@ -53,16 +60,24 @@ header {
   justify-content: center;
   align-items: center;
   gap: 15px;
+  transition: all 0.3s ease;
+}
+.nav-section nav:hover {
+  gap: 30px;
+  transition: all 0.3s ease;
 }
 .nav-section nav a {
   text-decoration: none;
   color: white;
+  transition: all 0.3s ease;
 }
 .nav-section nav a:hover,
 .nav-section nav a:active
 .nav-section nav a:focus {
-text-decoration: underline;
-color: rgb(238, 143, 95);
+  text-decoration: underline;
+  color: rgb(238, 143, 95);
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
 }
 .nav-section > a {
   display: flex;
@@ -71,7 +86,12 @@ color: rgb(238, 143, 95);
 .nav-section > a img {
   width: 35px;
   background-color: white;
-  border-radius: 50%
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+.nav-section > a img:hover {
+  transform: rotate(360deg);
+  transition: all 0.4s ease-in;
 }
 
 /* MAIN STYLING */
@@ -114,7 +134,7 @@ main {
 .main-banner button:hover {
   background-color: rgb(109, 109, 109);
   transition: all 0.3s ease;
-  transform: rotate(360deg);
+  transform: scale(1.2);
 }
 .main-banner button a {
   text-decoration: none;
@@ -197,7 +217,7 @@ main {
   background-color: lightslategray;
   color: white;
   transition: all 0.3s ease;
-  transform: translateY(-2px);
+  transform: scaleX(1.15);
 }
 .main-services article .article_assets {
   width: 60%;
@@ -233,9 +253,20 @@ main {
   min-width: 350px;
   max-width: 500px;
   background-color: lightgoldenrodyellow;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+.main-testimonials .articles article:hover {
+  transform: scale(1.1);
+  transition: all 0.3 ease;
 }
 .main-testimonials article img {
   border-radius: 50%;
+  transition: all 0.3s ease;
+}
+.main-testimonials article img:hover {
+  transform: scale(1.1) rotate(25deg);
+  transition: all 0.3s ease;
 }
 .main-testimonials article h3 {
   font-size: 25px;
@@ -297,10 +328,12 @@ main {
   padding: 5px 12px;
   height: 25px;
   min-width: 350px;
+  transition: all 0.3s ease-in
 }
 .contact form div input:focus {
   outline: none;
   box-shadow: 0 0 2px 1px rgb(139, 139, 139);
+  transition: all 0.3s ease-in;
 }
 
 .contact .others {
@@ -343,6 +376,11 @@ footer .media {
   justify-content: space-around;
   margin: 0;
   padding: 0;
+  transition: all 0.3s ease;
+}
+footer .media:hover {
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
 }
 footer .media img {
   border-radius: 50%;
@@ -356,7 +394,7 @@ footer .media img {
 footer .info img:hover {
   background-color: white;
   transition: all 0.3s ease;
-  transform: rotate(360deg);
+  transform: scale(1.15) rotate(360deg);
 }
 footer .copy {
   text-align: center;
