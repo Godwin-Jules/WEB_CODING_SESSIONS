@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block titre %}My Home page{% endblock titre%}</title>
+    <link rel="stylesheet" href="style.css" />
+    {% block css_files %}
+    <link rel="stylesheet" href="" />
+    {% endblock css_files %}
+  </head>
+  <body>
+    <header>
+      <h3>E.Vendor</h3>
+      <nav>
+        <a href="{% url 'blogs_homepage' %}">Page des blogs</a>
+        <a href="{% url 'account_homepage' %}">Page des comptes</a>
+      </nav>
+    </header>
+
+    {% block main_content %}
+    <main>
+      <h1>
+        Bienvenue sur notre site de promotion de livraison de toute sorte de
+        colis officiel ...
+      </h1>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. In
+        consequuntur deserunt, praesentium numquam quae tempore nulla eaque
+        error ex dicta debitis ratione, impedit architecto quibusdam odio
+        incidunt, at accusantium quos?
+      </p>
+    </main>
+    {% endblock main_content %}
+
+    <footer>
+      <div>
+        <p>Copyright &copy; All Rights Reserved 2025</p>
+      </div>
+      <div>
+        <a href="https://facebook.com">
+          <img src="facebook.png" alt="Facebook" />
+        </a>
+        <a href="https://instagram.com">
+          <img src="instagram.png" alt="Instagram" />
+        </a>
+        <a href="https://x.com">
+          <img src="x.png" alt="X" />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

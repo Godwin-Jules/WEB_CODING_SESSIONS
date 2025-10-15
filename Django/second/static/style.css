@@ -1,0 +1,8 @@
+:root {
+  --color_main: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
