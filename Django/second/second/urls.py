@@ -16,11 +16,13 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
-from .views import homepage
 
 urlpatterns = [
-    path('', homepage, name="homepage"),
     path('admin/', admin.site.urls),
     path('accounts/', include('accounts.urls'), name='accounts'),
     path('blogs/', include('blogs.urls'), name='blogs')
 ]
+"""
+localhost:8000/blogs/   => blogs
+localhost:8000/blogs/   => blogs_homepage
+"""
