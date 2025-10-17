@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block titre %}
+  Liste de toutes les publications
+{% endblock titre %}
+
+{% block css_files %}
+  <link rel="stylesheet" href="{% static 'blogs/blogs.css' %}">
+  <link rel="stylesheet" href="{% static 'blogs/includes/single_blog.css' %}">
+{% endblock css_files %}
+
+{% block main_content %}
+  <main>
+    <p>Le nombre total de blog à ce jour est {{ posts|length }}</p>
+    {% for blog in posts %}
+      {% include 'blogs/includes/single_blog.html' %}
+    {% endfor %}
+  </main>
+{% endblock main_content %}
