@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}
+  {{ post.title|default:'Post not found'}}
+{% endblock title %}
+
+{% block css_files %}{% endblock css_files %}
+
+{% block main_content %}
+  <main>
+    {% if post %}
+      <img src="{{ post.image }}" alt="{{ post.title }}">
+      <h1>{{ post.title }}</h1>
+      <p>{{ post.description }}</p>
+    {% else %}
+      <h2>Aucune publication ne correspond à votre demande !</h2>
+    {% endif %}
+  </main>
+{% endblock main_content %}

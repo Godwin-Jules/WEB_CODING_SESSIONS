@@ -1,5 +1,5 @@
 <article>
   <img src="{{ blog.image }}" alt="{{ blog.image|default:"Image not found" }}" />
-  <h3>{{ blog.title|default:"New title which is not defined yet!"|addslashes }}</h3>
-  <p>{{ blog.excerpt|default:"lorem ipsumqdkfnqjs fqmejfiefmiesflikesjklfhqselfqselfh" }}</p>
+  <a href="{% url 'single_post' blog.title %}"><h3>{{ blog.title|default:"No title" }}</h3></a>
+  <p>{{ blog.description|default:'No description'}}</p>
 </article>
