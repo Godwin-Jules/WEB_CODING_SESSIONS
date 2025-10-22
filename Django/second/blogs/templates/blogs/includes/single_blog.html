@@ -1,5 +1,6 @@
 <article>
   <img src="{{ blog.image }}" alt="{{ blog.image|default:"Image not found" }}" />
+  <!-- <a href="{% url 'single_post' post_title=blog.title %}"><h3>{{ blog.title|default:"No title" }}</h3></a> -->
   <a href="{% url 'single_post' blog.title %}"><h3>{{ blog.title|default:"No title" }}</h3></a>
   <p>{{ blog.description|default:'No description'}}</p>
 </article>
