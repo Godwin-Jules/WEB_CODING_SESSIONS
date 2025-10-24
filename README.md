@@ -31,7 +31,7 @@ Les différentes pratiques au cours de la démo :
 
 1. [x] Reproduction d’une landing page moderne.
 > Dossier : [LandingPage][2]  
-> Lien du design Figma : [Landing Page Figma Design][3]
+> Lien du design Figma : [Landing Page Figma Design][3]  
 > Lien public : <https://mdk.infinityfreeapp.com/>
 
 2. [x] Deuxième version de la landing page
