@@ -65,7 +65,7 @@ Tout le contenu des démos se trouve dans le dossier [Backend/Demos][6]
 #### 🧩 Projets Réalisés :
 
 1. [ ] Application web de génération d'identitiés fictives
-> Dossier : Loading...  
+> Dossier : [FakeIdentities](Backend/Projects/FakeIdentities/)  
 > Lien public : Loading...
 
 2. [ ] Système de blog (Loading...)
