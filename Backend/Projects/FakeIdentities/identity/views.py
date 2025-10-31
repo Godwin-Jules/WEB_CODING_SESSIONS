@@ -3,7 +3,7 @@ from django.shortcuts import render
 
 
 def homepage(request):
-    return HttpResponse('This works!')
+    return render(request, 'identity/index.html')
 
 
 def all_identities(request):
