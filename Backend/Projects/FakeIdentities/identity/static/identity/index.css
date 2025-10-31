@@ -23,6 +23,7 @@ a:visited,
 a:focus {
   text-decoration: none;
   color: inherit;
+  cursor: pointer;
 }
 
 /* ============== HEADER SECTION ============== */
@@ -80,7 +81,6 @@ header nav a:visited {
 header nav a:hover,
 header nav a:focus {
   color: var(--color-white);
-  transition: var(--transition);
 }
 
 /* ============== MAIN SECTION ============== */
@@ -136,7 +136,6 @@ header nav a:focus {
 .description button:hover,
 .description button:focus {
   transform: translateY(-2px);
-  transition: var(--transition);
 }
 .hero > img {
   max-height: 600px;
@@ -179,7 +178,6 @@ header nav a:focus {
 }
 .testimonies .testimonials article:hover {
   transform: scale(1.02);
-  transition: all 0.3 ease;
 }
 .testimonies article .content {
   display: flex;
@@ -192,16 +190,13 @@ header nav a:focus {
   width: 100px;
   height: 100px;
   border-radius: 50%;
-  transition: all 0.3s ease;
 }
 .testimonies article img:hover,
 header .logo img:hover {
   transform: scale(1.1) rotate(25deg);
-  transition: var(--transition);
 }
 .testimonies article .content:has(img:hover) {
   gap: 100px;
-  transition: var(--transition);
 }
 .testimonies article h3 {
   font-size: 25px;
@@ -239,7 +234,6 @@ footer .media {
 }
 footer .media:hover {
   transform: translateY(-3px);
-  transition: var(--transition);
 }
 footer .media img {
   border-radius: 50%;
@@ -251,7 +245,6 @@ footer .media img {
 }
 footer .media img:hover {
   background-color: var(--color-white);
-  transition: var(--transition);
   transform: scale(1.15) rotate(360deg);
 }
 

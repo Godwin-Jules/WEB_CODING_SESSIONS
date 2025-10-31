@@ -1,0 +1,44 @@
+{% extends 'identity/index.html' %}
+{% load static %}
+
+{% block title %}
+  Fake Identity Generator | Identities Page
+{% endblock title %}
+
+{% block css %}
+  <link rel="stylesheet" href="{% static 'identity/all_identities.css' %}">
+{% endblock css %}
+
+{% block content %}
+<main>
+  <h1>All Identities Available</h1>
+  <section class="identities">
+    {% for identity in all_identities %}
+      <a href="{% url 'identities:single_identity' identity.id %}">
+        <div class="id_card">
+          <div class="card_row">
+            <div class="label">Last Name:</div>
+            <div class="value">{{ identity.lastName }}</div>
+          </div>
+          <div class="card_row">
+            <div class="label">First Name:</div>
+            <div class="value">{{ identity.firstName }}</div>
+          </div>
+          <div class="card_row">
+            <div class="label">Region:</div>
+            <div class="value">{{ identity.country }}</div>
+          </div>
+          <div class="card_row">
+            <div class="label">Company:</div>
+            <div class="value">{{ identity.company }}</div>
+          </div>
+          <div class="card_row">
+            <div class="label">Postal Zip:</div>
+            <div class="value">{{ identity.postalZip }}</div>
+          </div>
+        </div>
+      </a>
+    {% endfor %}
+  </section>
+</main>
+{% endblock content %}
