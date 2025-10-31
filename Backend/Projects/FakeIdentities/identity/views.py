@@ -1,7 +1,9 @@
 import json
 from django.shortcuts import render
+from fake_identities.settings import BASE_DIR
 
-DATA_PATH = r'D:\PROJECTS\WEB_CODING_SESSIONS\Backend\Projects\FakeIdentities\identity\database.json'
+
+DATA_PATH = BASE_DIR / 'identity' / 'database.json'
 
 def get_identity(id=None) -> list[dict] | dict:
     try:

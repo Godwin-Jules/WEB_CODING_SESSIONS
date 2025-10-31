@@ -1,0 +1,16 @@
+services:
+  - type: web
+    plan: free
+    name: fake_identities
+    env: python
+    runtime: python
+    buildCommand: ./build.sh
+    startCommand: gunicorn fake_identities.wsgi:application
+    envVars:
+      - key: WEB_CONCURRENCY
+        value: 4
+      - key: DJANGO_SETTINGS_MODULE
+        value: fake_identities.settings
+      - key: PYTHON_VERSION
+        value: 3.13.4
+    staticPublishPath: staticfiles
