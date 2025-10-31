@@ -1,0 +1,65 @@
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-items: center;
+  padding: 20px 0px;
+  margin: 0 0 50px;
+}
+main h1 {
+  font-size: 35px;
+  font-weight: 750;
+  margin: 35px 0;
+  text-align: center;
+}
+main h1 span {
+  font-size: inherit;
+  font-weight: normal;
+}
+.id_card,
+.credit_card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  border: 1px solid var(--color-form-border);
+  border-radius: 12px;
+  padding: 50px;
+  width: 800px;
+}
+.id_card:hover {
+  background-color: var(--color-form-border);
+}
+.id_card .card_row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 12px;
+}
+.label {
+  font-weight: bold;
+}
+.card_row.bio {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.card_row.bio .value {
+  background-color: silver;
+  border-radius: 8px;
+  padding: 8px;
+}
+.combine {
+  display: flex;
+  flex-direction: row;
+  gap: 52px;
+}
+.credit_card {
+  padding: 20px;
+  /* border: 1px solid var(--color-black); */
+  background-color: burlywood;
+  border-radius: 20px;
+  padding: 25px 35px;
+  gap: 35px;
+  width: 420px;
+}

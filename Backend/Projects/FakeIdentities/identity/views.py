@@ -1,16 +1,15 @@
 import json
-from django.http import HttpResponse
 from django.shortcuts import render
 
 DATA_PATH = r'D:\PROJECTS\WEB_CODING_SESSIONS\Backend\Projects\FakeIdentities\identity\database.json'
 
-def get_identity(id=None) -> list[dict]:
+def get_identity(id=None) -> list[dict] | dict:
     try:
         with open(DATA_PATH, 'r', encoding='utf-8') as ids:
             all_ids = json.load(ids)
             if id:
-                identity = [ident for ident in all_ids if ident.get(id) == id]
-                return identity
+                identity = [ident for ident in all_ids if ident.get('id') == id]
+                return identity[0]
             return all_ids
     except Exception as e:
         print("Error during data loading...", e)
@@ -31,4 +30,7 @@ def all_identities(request):
 
 
 def single_identity(request, id):
-    return HttpResponse(f'This works for id: {id} too!')
+    identity = get_identity(id)
+    return render(request, 'identity/single_identity.html', {
+        'id_info': identity
+    })

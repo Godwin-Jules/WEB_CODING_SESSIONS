@@ -1,0 +1,95 @@
+{% extends 'identity/index.html' %}
+{% load static %}
+
+{% block title %}
+  Single Identity Page
+{% endblock title %}
+
+{% block css %}
+  <link rel="stylesheet" href="{% static 'identity/single_identity.css' %}">
+{% endblock css %}
+
+{% block content %}
+<main>
+  <h1>ID Name: <span>{{ id_info.firstName }} {{ id_info.lastName|upper }}</span></h1>
+  <div class="id_card">
+    <div class="card_row">
+      <div class="label">ID:</div>
+      <div class="value">{{ id_info.guid }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Last Name:</div>
+      <div class="value">{{ id_info.lastName }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">First Name:</div>
+      <div class="value">{{ id_info.firstName }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Phone Number:</div>
+      <div class="value">{{ id_info.phone }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Email:</div>
+      <div class="value">{{ id_info.email }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Company:</div>
+      <div class="value">{{ id_info.company }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Region:</div>
+      <div class="value">{{ id_info.country }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Postal Zip:</div>
+      <div class="value">{{ id_info.postalZip }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">City:</div>
+      <div class="value">{{ id_info.city }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Address:</div>
+      <div class="value">{{ id_info.address }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">GPS Position:</div>
+      <div class="value">{{ id_info.position }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Company:</div>
+      <div class="value">{{ id_info.company }}</div>
+    </div>
+    <div class="card_row">
+      <div class="label">Cars:</div>
+      <div class="value">{{ id_info.cars }}</div>
+    </div>
+    <div class="card_row bio">
+      <div class="label">Biography:</div>
+      <div class="value">{{ id_info.bio }}</div>
+    </div>
+    <div class="label">Credit Card Info:</div>
+    <div class="credit_card">
+      <div class="card_row">
+        <div class="label">Credit Card:</div>
+        <div class="value">{{ id_info.creditCard }}</div>
+      </div>
+      <div class="combine">
+        <div class="card_row">
+          <div class="label">CVV:</div>
+          <div class="value">{{ id_info.cvv }}</div>
+        </div>
+        <div class="card_row">
+          <div class="label">PIN:</div>
+          <div class="value">{{ id_info.pin }}</div>
+        </div>
+      </div>
+      <div class="card_row">
+        <div class="label">Total Amount:</div>
+        <div class="value">{{ id_info.amount }}</div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock content %}
