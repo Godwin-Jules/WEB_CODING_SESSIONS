@@ -66,7 +66,7 @@ Tout le contenu des démos se trouve dans le dossier [Backend/Demos][6]
 
 1. [ ] Application web de génération d'identitiés fictives
 > Dossier : [FakeIdentities](Backend/Projects/FakeIdentities/)  
-> Lien public : Loading...
+> Lien public : <https://fake-identities.onrender.com>
 
 2. [ ] Système de blog (Loading...)
 > Dossier : Loading...  
